@@ -1,0 +1,6 @@
+{
+  "name": "Vektor Assistant",
+  "description": "Customizable virtual assistant workspace with Ollama, Hermes, and external API support, voice commands, read-aloud, local history, chat export, multi-language interface, and an extensible plugin system.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
